@@ -12,7 +12,7 @@ STBUTTON = [
   ],
   [
     InlineKeyboardButton(
-      text="⌯ ❍ᴡɴᴇʀ ⌯",
+      text="⌯ 𝐇єᴧʀ፝֠֩ᴛʙєᴧᴛ ⌯",
       user_id=OWNER_ID,
     ),
       InlineKeyboardButton(
@@ -27,8 +27,8 @@ STBUTTON = [
 
 ABOUT_BUTTON = [
     [
-        InlineKeyboardButton("⌯ 𝛅ᴜᴘᴘσʀᴛ ⌯", url="https://t.me/oldskoolgc"),
-        InlineKeyboardButton("⌯ ᴜᴘᴅᴧᴛє ˼⌯", url="https://t.me/iamvillain77")
+        InlineKeyboardButton("⌯ 𝛅ᴜᴘᴘσʀᴛ ⌯", url="https://t.me/ll_P_U_L_lI"),
+        InlineKeyboardButton("⌯ ᴜᴘᴅᴧᴛє ˼⌯", url="https://t.me/UFC_UPDATES")
     ],
     [
         InlineKeyboardButton("⌯ ʙᴧᴄᴋ ⌯", callback_data=f"HELP_BACK")
