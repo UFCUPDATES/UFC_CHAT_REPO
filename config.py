@@ -12,12 +12,12 @@ MONGO_URL = getenv("MONGO_URL", None)
 AUTH_CHANNEL = int(getenv("AUTH_CHANNEL", None))
 FSUB = getenv("FSUB", False)
 OWNER_ID = int(getenv("OWNER_ID", None))
-OWNER = 5909658683
-LOGGER_GROUP_ID = -1002167912575
-BOT_NAME = os.environ.get("BOT_NAME","Ҩ፝֟፝ɴ┋ꕶʜɪᴢ֟፝ᴜᴋᴀ ♡")
-BOT_USERNAME = os.environ.get("BOT_USERNAME", "Shizuka_Chat_Robot")
-SUPPORT_GROUP = os.environ.get("SUPPORT_GROUP", "oldskoolgc")
-UPDATES_CHANNEL = os.environ.get("UPDATES_CHANNEL", "iamvillain77")
+OWNER = 8195333063
+LOGGER_GROUP_ID = -1002843758956
+BOT_NAME = os.environ.get("BOT_NAME","──⃜֯〬͢៎꯭꯭꯭᪵֯〬✨⃪꯭᪳〬༎꯭᪵ࠫ𝚻꯭𝚲⵿𝚴⵿𝐔꯭ ⃪〬༎꯭꯭‌֯🌸̶꯭᪵֯᪳〬𓆩֯〬͢⎯꯭꯭͈᳑‌꯭꯭‌")
+BOT_USERNAME = os.environ.get("BOT_USERNAME", "UFC_CHAT_BOT")
+SUPPORT_GROUP = os.environ.get("SUPPORT_GROUP", "ll_P_U_L_lI")
+UPDATES_CHANNEL = os.environ.get("UPDATES_CHANNEL", "UFC_UPDATES")
 
 STICKER = [
 "CAACAgUAAxkBAAKV2Ge_HEejUGb8foZZ9eunAivt46rNAAL9EQAC-EXwV3yNmpSjijuwHgQ",
