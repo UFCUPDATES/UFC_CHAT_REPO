@@ -184,7 +184,7 @@ async def on_new_chat_members(client: Client, message: Message):
                 [
                     InlineKeyboardButton("ᴧᴅᴅ ϻє ʙᴧʙʏ", url=f"https://t.me/{BOT_USERNAME}?startgroup=s&admin=delete_messages+manage_video_chats+pin_messages+invite_users")],
                 [
-                    InlineKeyboardButton("ᴊσɪη sᴜᴘᴘσʀᴛ", url="https://t.me/Rishu1286")
+                    InlineKeyboardButton("ᴊσɪη sᴜᴘᴘσʀᴛ", url="https://t.me/UFC_UPDATES")
                 ]
             ])
         )
@@ -230,7 +230,7 @@ async def on_left_chat_member(client: Client, message: Message):
             photo=random.choice(IMG),
             caption=left_msg,
             reply_markup=InlineKeyboardMarkup([
-                [InlineKeyboardButton("sᴇᴇ ɢʀᴏᴜᴘ", url=f"https://t.me/{message.chat.username}" if message.chat.username else "https://t.me/rishu1286")]
+                [InlineKeyboardButton("sᴇᴇ ɢʀᴏᴜᴘ", url=f"https://t.me/{message.chat.username}" if message.chat.username else "https://t.me/UFC_UPDATES")]
             ])
         )
 
