@@ -40,12 +40,113 @@ async def start(client, m: Message):
         await client.send_message(LOGGER_GROUP_ID, log_msg)
 
 
-        accha = await m.reply_text(text="**ꜱᴛᴧʀᴛɪηɢ....🥀**")
+        accha = await m.reply_text(text="**ꜱᴛᴧʀᴛɪηɢ....**")
         await asyncio.sleep(1)
-        await accha.edit("**ᴘɪηɢ ᴘσηɢ...🍫**")
-        await asyncio.sleep(0.5)
-        await accha.edit("**ꜱᴛᴧʀᴛєᴅ.....😱**")
-        await asyncio.sleep(0.5)
+                await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤**""")
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃**""")
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃
+║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.**""")
+
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃
+║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
+┃**""")     
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃
+║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
+┃
+║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.**""")
+
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃
+║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
+┃
+║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.
+┃**""")
+
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃
+║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
+┃
+║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.
+┃
+║➣ ᴍᴀᴋᴇ ʏᴏᴜʀ ᴏᴡɴ ᴄʜᴀᴛʙᴏᴛ**""")
+
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃
+║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
+┃
+║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.
+┃
+║➣ ᴍᴀᴋᴇ ʏᴏᴜʀ ᴏᴡɴ ᴄʜᴀᴛʙᴏᴛ
+┃**""")
+
+        await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
+┃
+║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
+┃
+║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.
+┃
+║➣ ᴍᴀᴋᴇ ʏᴏᴜʀ ᴏᴡɴ ᴄʜᴀᴛʙᴏᴛ 
+┃
+╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
+
+        await asyncio.sleep(0.01)
+        await accha.edit("""**╭━━━━━━= • 𝐇𝐈 • =━━━━━➤
+┃
+┣─➤ 𝐓𝐇𝐀𝐍𝐊𝐒
+┃
+┣─➤ 
+┃
+┣─➤ 
+┃
+╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
+        await accha.edit("""**╭━━━━━━= • 𝐇𝐈 • =━━━━━➤
+┃
+┣─➤ 𝐓𝐇𝐀𝐍𝐊𝐒
+┃
+┣─➤ 𝐅𝐎𝐑
+┃
+┣─➤ 
+┃
+╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
+
+        await accha.edit("""**╭━━━━━━= • 𝐇𝐈 • =━━━━━➤
+┃
+┣─➤ 𝐓𝐇𝐀𝐍𝐊𝐒
+┃
+┣─➤ 𝐅𝐎𝐑
+┃
+┣─➤ 𝐒𝐓𝐀𝐑𝐓𝐈𝐍𝐆 🥰
+┃
+╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
+
+
+        await accha.edit("**__ꨄ︎ ѕ__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ sт__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ︎ ѕтα__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ︎ ѕтαя__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ sтαят__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ︎ sтαятι__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ︎ sтαятιи__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ sтαятιиg__**")
+        await asyncio.sleep(0.01)
+        await accha.edit("**__ꨄ︎ ѕтαятιиg.__**")
+        await asyncio.sleep(0.1)
+        await accha.edit("**__ꨄ sтαятιиg.....__**")
+        await asyncio.sleep(0.1)
+        await accha.edit("**__ꨄ︎ ѕтαятιиg......__**")
+        await asyncio.sleep(0.1)
+        await accha.edit("**__ꨄ sтαятιиg.......__**")
         await accha.delete()
 
         # ✅ Ensure `START_IMG` and `START` variables exist
@@ -81,8 +182,9 @@ async def on_new_chat_members(client: Client, message: Message):
             caption=START,
             reply_markup=InlineKeyboardMarkup([
                 [
-                    InlineKeyboardButton("ᴧᴅᴅ ϻє ʙᴧʙʏ", url=f"https://t.me/{BOT_USERNAME}?startgroup=s&admin=delete_messages+manage_video_chats+pin_messages+invite_users"),
-                    InlineKeyboardButton("ᴊσɪη sᴜᴘᴘσʀᴛ", url="https://t.me/iamvillain77")
+                    InlineKeyboardButton("ᴧᴅᴅ ϻє ʙᴧʙʏ", url=f"https://t.me/{BOT_USERNAME}?startgroup=s&admin=delete_messages+manage_video_chats+pin_messages+invite_users")],
+                [
+                    InlineKeyboardButton("ᴊσɪη sᴜᴘᴘσʀᴛ", url="https://t.me/Rishu1286")
                 ]
             ])
         )
@@ -128,7 +230,7 @@ async def on_left_chat_member(client: Client, message: Message):
             photo=random.choice(IMG),
             caption=left_msg,
             reply_markup=InlineKeyboardMarkup([
-                [InlineKeyboardButton("sᴇᴇ ɢʀᴏᴜᴘ", url=f"https://t.me/{message.chat.username}" if message.chat.username else "https://t.me/iamvillain77")]
+                [InlineKeyboardButton("sᴇᴇ ɢʀᴏᴜᴘ", url=f"https://t.me/{message.chat.username}" if message.chat.username else "https://t.me/rishu1286")]
             ])
         )
 
@@ -142,8 +244,7 @@ async def help_command(client, message):
         caption=HELP_READ,
         reply_markup=InlineKeyboardMarkup([
             [
-                InlineKeyboardButton("ᴀᴅᴅ ᴍᴇ ʙᴀʙʏ", url=f"https://t.me/{client.me.username}?startgroup=s&admin=delete_messages+manage_video_chats+pin_messages+invite_users"),
-                InlineKeyboardButton("ᴊᴏɪɴ sᴜᴘᴘᴏʀᴛ", url="https://t.me/iamvillain77")
+                InlineKeyboardButton("ᴀᴅᴅ ᴍᴇ ʙᴀʙʏ", url=f"https://t.me/{client.me.username}?startgroup=s&admin=delete_messages+manage_video_chats+pin_messages+invite_users")
             ]
         ])
     )
@@ -157,8 +258,7 @@ async def help_button(client, callback_query):
     
     keyboard = InlineKeyboardMarkup([
         [
-            InlineKeyboardButton("ʙᴀᴄᴋ ᴛᴏ ʜᴏᴍᴇ", callback_data="back"),
-            InlineKeyboardButton("ᴊᴏɪɴ sᴜᴘᴘᴏʀᴛ", url="https://t.me/iamvillain77")
+            InlineKeyboardButton("ʙᴀᴄᴋ ᴛᴏ ʜᴏᴍᴇ", callback_data="back")
         ]
     ])
     await callback_query.answer()
