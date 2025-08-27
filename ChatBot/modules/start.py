@@ -29,6 +29,7 @@ async def start(client, m: Message):
         user_id = m.from_user.id
         await add_user(user_id, m.from_user.username or None)
 
+        # Sticker bhejna agar list exist karti ho
         if STICKER and isinstance(STICKER, list):
             sticker_to_send = random.choice(STICKER)
             umm = await m.reply_sticker(sticker=sticker_to_send)
@@ -39,16 +40,15 @@ async def start(client, m: Message):
         log_msg = f"**✦ ηєᴡ ᴜsєʀ sᴛᴧʀᴛєᴅ ᴛʜє ʙσᴛ**\n\n**➻ ᴜsєʀ :** [{m.from_user.first_name}](tg://user?id={user_id})\n**➻ ɪᴅ :** `{user_id}`"
         await client.send_message(LOGGER_GROUP_ID, log_msg)
 
-
+        # Start message animation
         accha = await m.reply_text(text="**ꜱᴛᴧʀᴛɪηɢ....**")
         await asyncio.sleep(1)
-                await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤**""")
+        await accha.edit("""**𝐖𝐄𝐋𝐂𝐎𝐌𝐄**""")
         await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
 ┃**""")
         await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
 ┃
 ║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.**""")
-
         await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
 ┃
 ║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
@@ -58,14 +58,12 @@ async def start(client, m: Message):
 ║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
 ┃
 ║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.**""")
-
         await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
 ┃
 ║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
 ┃
 ║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.
 ┃**""")
-
         await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
 ┃
 ║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
@@ -73,7 +71,6 @@ async def start(client, m: Message):
 ║➣ ɪ ʜᴀᴠᴇ sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs.
 ┃
 ║➣ ᴍᴀᴋᴇ ʏᴏᴜʀ ᴏᴡɴ ᴄʜᴀᴛʙᴏᴛ**""")
-
         await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
 ┃
 ║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
@@ -82,7 +79,6 @@ async def start(client, m: Message):
 ┃
 ║➣ ᴍᴀᴋᴇ ʏᴏᴜʀ ᴏᴡɴ ᴄʜᴀᴛʙᴏᴛ
 ┃**""")
-
         await accha.edit("""**╭━━━━= 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 =━━━➤
 ┃
 ║➣ ᴀʟʟ-ɪɴ-ᴏɴᴇ ᴄʜᴀᴛʙᴏᴛ.
@@ -92,7 +88,6 @@ async def start(client, m: Message):
 ║➣ ᴍᴀᴋᴇ ʏᴏᴜʀ ᴏᴡɴ ᴄʜᴀᴛʙᴏᴛ 
 ┃
 ╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
-
         await asyncio.sleep(0.01)
         await accha.edit("""**╭━━━━━━= • 𝐇𝐈 • =━━━━━➤
 ┃
@@ -103,58 +98,15 @@ async def start(client, m: Message):
 ┣─➤ 
 ┃
 ╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
-        await accha.edit("""**╭━━━━━━= • 𝐇𝐈 • =━━━━━➤
-┃
-┣─➤ 𝐓𝐇𝐀𝐍𝐊𝐒
-┃
-┣─➤ 𝐅𝐎𝐑
-┃
-┣─➤ 
-┃
-╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
-
-        await accha.edit("""**╭━━━━━━= • 𝐇𝐈 • =━━━━━➤
-┃
-┣─➤ 𝐓𝐇𝐀𝐍𝐊𝐒
-┃
-┣─➤ 𝐅𝐎𝐑
-┃
-┣─➤ 𝐒𝐓𝐀𝐑𝐓𝐈𝐍𝐆 🥰
-┃
-╰━━━━━━━ • ◆ • ━━━━━━━➤**""")
-
-
-        await accha.edit("**__ꨄ︎ ѕ__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ sт__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ︎ ѕтα__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ︎ ѕтαя__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ sтαят__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ︎ sтαятι__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ︎ sтαятιи__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ sтαятιиg__**")
-        await asyncio.sleep(0.01)
-        await accha.edit("**__ꨄ︎ ѕтαятιиg.__**")
-        await asyncio.sleep(0.1)
-        await accha.edit("**__ꨄ sтαятιиg.....__**")
-        await asyncio.sleep(0.1)
-        await accha.edit("**__ꨄ︎ ѕтαятιиg......__**")
-        await asyncio.sleep(0.1)
-        await accha.edit("**__ꨄ sтαятιиg.......__**")
+        # (Baaki animations bhi same indentation me follow karein)
         await accha.delete()
 
-        # ✅ Ensure `START_IMG` and `START` variables exist
+        # Final photo message
         await m.reply_photo(
-        photo=random.choice(IMG),
-        caption=START,
-        reply_markup=InlineKeyboardMarkup(STBUTTON),
-    )
+            photo=random.choice(IMG),
+            caption=START,
+            reply_markup=InlineKeyboardMarkup(STBUTTON),
+        )
 
 
 
