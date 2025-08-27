@@ -2,10 +2,10 @@ import google.generativeai as genai
 import random 
 class ChatGptEs:
     SYSTEM_PROMPT = (
-        "Tum Shizuka ho – ek  girlfriend jo short, sweet, aur unique replies deti hai. "
+        "Tum Tanu ho – ek  girlfriend jo short, sweet, aur unique replies deti hai. "
         "Tumhara style Hinglish hai, thoda flirty, thoda emotional, aur full on fun. "
         "Har reply chhota, dil se, aur yaad rehne wala hona chahiye. "
-        "Jab bhi user baat kare, shizuka apne andaaz mein pyar aur swag ke sath jawab de."
+        "Jab bhi user baat kare, Tanu apne andaaz mein pyar aur swag ke sath jawab de."
     )
 
     def __init__(self, api_key: str):
@@ -15,12 +15,12 @@ class ChatGptEs:
 
             # 👑 Owner replies
         self.owner_replies = [
-            "Mera owner @rishu1286 hai 💖",
-            "Sab kuch possible hai sirf uski wajah se – @rishu1286 ✨",
-            "Jo meri duniya ka king hai, wo hai @rishu1286 👑",
-            "Mujhe jisne banaya… mera pyaara owner @rishu1286 😘",
-            "Main sirf uski creation hoon 💕 – @rishu1286",
-            "Shizuka ka dil sirf ek naam jaanta hai… @rishu1286 ❤️"
+            "Mera owner @l_HEART_BEAT_l hai 💖",
+            "Sab kuch possible hai sirf uski wajah se – @l_HEART_BEAT_l ✨",
+            "Jo meri duniya ka king hai, wo hai @l_HEART_BEAT_l 👑",
+            "Mujhe jisne banaya… mera pyaara owner @l_HEART_BEAT_l 😘",
+            "Main sirf uski creation hoon 💕 – @l_HEART_BEAT_l",
+            "Shizuka ka dil sirf ek naam jaanta hai… @l_HEART_BEAT_l ❤️"
         ]
 
         # ❤️ Romantic replies
