@@ -1,4 +1,5 @@
 import requests
+import webbrowser
 
 class ChatGptEs:
     TEXT_API = "https://chatapi.anshppt19.workers.dev/?prompt="
@@ -6,11 +7,26 @@ class ChatGptEs:
 
     def ask_question(self, message: str) -> str:
         try:
-            # Agar prompt me image related keyword hai toh image API call karo
-            if any(word in message.lower() for word in ["Image", "Pic", "Banao", "Make", "Generate", "Photo", "Gen", "Draw", "Make picture", "Generate image"]):
-                url = self.IMAGE_API + requests.utils.quote(message)
-                return url   # direct link hi final reply hai
+            lower_msg = message.lower()
+
+            # Agar image related keyword hai toh image API use karo
+            trigger_words = ["image", "pic", "photo", "draw", "make picture", "generate image"]
+
+            if any(word in lower_msg for word in trigger_words):
+                # Keyword ke baad ka text nikaalo
+                for word in trigger_words:
+                    if word in lower_msg:
+                        # Example: "generate image of a cat" -> "of a cat"
+                        prompt = message.lower().split(word, 1)[-1].strip()
+                        break
+
+                if not prompt:  # Agar keyword ke baad kuch nahi likha
+                    prompt = "random cute wallpaper"
+
+                url = self.IMAGE_API + requests.utils.quote(prompt)
+                return url   # Image link return karo
             else:
+                # Text API call
                 url = self.TEXT_API + requests.utils.quote(message)
                 response = requests.get(url)
                 response.raise_for_status()
@@ -28,4 +44,8 @@ chatbot_api = ChatGptEs()
 print(chatbot_api.ask_question("Hello Taunu ❤️"))
 
 # Image generation
-print(chatbot_api.ask_question("Generate image of a cute anime cat"))
+image_url = chatbot_api.ask_question("Generate image of a cute anime cat")
+print(image_url)
+
+# Browser me image kholne ke liye
+webbrowser.open(image_url)
