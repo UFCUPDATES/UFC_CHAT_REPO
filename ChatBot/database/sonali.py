@@ -2,7 +2,7 @@ import requests
 import webbrowser
 
 class ChatGptEs:
-    TEXT_API = "https://chatapi.anshppt19.workers.dev/?prompt="
+    TEXT_API = "https://rellllll.anshppt19.workers.dev/?prompt="
     IMAGE_API = "https://direct-img.rishuapi.workers.dev/?prompt="
 
     def ask_question(self, message: str) -> str:
