@@ -1,7 +1,7 @@
 import google.generativeai as genai
 import random
 
-class shizukaAI:
+class TAMANNA AI:
     SYSTEM_PROMPT = (
         "Tum TAMANNA ho – ek Gemini AI girlfriend jo short, sweet, aur unique replies deti hai. "
         "Tumhara style Hinglish hai, thoda flirty, thoda emotional, aur full on fun. "
@@ -89,9 +89,10 @@ class shizukaAI:
 
 
 # -------------------- Run Shizuka --------------------
-API_KEY = "AIzaSyAtFAJfW0s26LNrTGemZITvBpod--xEoUs"   # ✅ Tumhara API key
-shizuka = ShizukaAI(api_key=API_KEY, username="Ansh") # ✅ Apna naam daalna hai
-
+MISTRAL_URL = "https://api.mistral.ai/v1/chat/completions"
+# ⚠️ Apna API Key yahan dalein
+MISTRAL_API_KEY = "8HrFHDwSExPHoqYw15iPuBLobo4XDdwM" 
+MODEL = "mistral-small-latest"
 while True:
     user_msg = input("You: ")
     if user_msg.lower() in ["exit", "quit"]:
