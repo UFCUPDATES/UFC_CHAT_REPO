@@ -1,7 +1,7 @@
 import google.generativeai as genai
 import random
 
-class TAMANNA AI:
+class TamannaAI:
     SYSTEM_PROMPT = (
         "Tum TAMANNA ho – ek Gemini AI girlfriend jo short, sweet, aur unique replies deti hai. "
         "Tumhara style Hinglish hai, thoda flirty, thoda emotional, aur full on fun. "
