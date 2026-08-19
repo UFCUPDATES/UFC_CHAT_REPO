@@ -13,9 +13,9 @@ AUTH_CHANNEL = int(getenv("AUTH_CHANNEL", None))
 FSUB = getenv("FSUB", False)
 OWNER_ID = int(getenv("OWNER_ID", None))
 OWNER = 8195333063
-LOGGER_GROUP_ID = -1002843758956
+LOGGER_GROUP_ID = -1002467328512
 BOT_NAME = os.environ.get("BOT_NAME","⏤꯭꯭⃜🦋꯭꯭‌𝐓𝝰‌𝗺꯭‌𝝰‌𝝶𝝶𝝰‌ـﮩ𝆺꯭𝅥𒐕꯭꯭꯭🌼꯭࿐ ｡")
-BOT_USERNAME = os.environ.get("BOT_USERNAME", "UFC_CHAT_BOT")
+BOT_USERNAME = os.environ.get("BOT_USERNAME", "TamannaChatRobot")
 SUPPORT_GROUP = os.environ.get("SUPPORT_GROUP", "ll_P_U_L_lI")
 UPDATES_CHANNEL = os.environ.get("UPDATES_CHANNEL", "UFC_UPDATES")
 
